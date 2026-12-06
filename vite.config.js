@@ -13,6 +13,7 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        index: resolve(raiz, 'index.html'),
         inicio: resolve(raiz, 'inicio.html'),
         profesionales: resolve(raiz, 'profesionales.html'),
         servicio: resolve(raiz, 'servicio.html'),
