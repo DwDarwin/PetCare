@@ -14,8 +14,6 @@ export default defineConfig({
       reportsDirectory: 'coverage',
       include: ['js/**/*.js', 'src/**/*.{js,jsx}'],
       exclude: [
-        'js/paginas/**',
-        'js/main.js',
         'src/entradas/**',
         'js/datos/semilla/**',
       ],

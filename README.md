@@ -62,36 +62,39 @@ La aplicación abre en `http://localhost:5173/inicio.html`.
 ```text
 Petcare/
 ├─ inicio.html                 # Entrada React (inicio)
-├─ profesionales.html          # Catálogo de profesionales
-├─ servicio.html               # Detalle del servicio/profesional
-├─ acceso.html                 # Inicio de sesión y registro
-├─ panel-familia.html          # Panel del rol familia
-├─ panel-profesional.html      # Panel del rol profesional
+├─ profesionales.html          # Entrada React (catálogo de profesionales)
+├─ servicio.html               # Entrada React (detalle del servicio/profesional)
+├─ acceso.html                 # Entrada React (inicio de sesión y registro)
+├─ panel-familia.html          # Entrada React (panel del rol familia)
+├─ panel-profesional.html      # Entrada React (panel del rol profesional)
 │
 ├─ src/                        # Código React
 │  ├─ entradas/
-│  │  └─ inicio.jsx            # Punto de montaje de React (createRoot)
-│  ├─ paginas/
-│  │  └─ InicioPage.jsx        # Página de inicio
+│  │  ├─ montar.jsx            # Layout compartido + montaje con createRoot
+│  │  ├─ inicio.jsx            # Punto de montaje de la portada
+│  │  ├─ profesionales.jsx     # Punto de montaje del catálogo
+│  │  ├─ servicio.jsx          # Punto de montaje del detalle
+│  │  ├─ acceso.jsx            # Punto de montaje de acceso
+│  │  ├─ panel-familia.jsx     # Punto de montaje del panel familia
+│  │  └─ panel-profesional.jsx # Punto de montaje del panel profesional
+│  ├─ paginas/                 # InicioPage, ProfesionalesPage, ServicioPage, etc.
 │  ├─ componentes/
 │  │  ├─ layout/               # Navbar, Footer
-│  │  ├─ secciones/            # Buscador, TarjetaServicio, TarjetaProfesional, Testimonio
+│  │  ├─ secciones/            # Buscador, PanelFiltros, TarjetaProfesional, TarjetaReserva, Testimonio
 │  │  └─ ui/                   # HuellaIcono, Valoracion
 │  ├─ hooks/                   # useEstado, useSesion, useFavorito, useBuscador
 │  └─ utilidades/
 │     └─ busqueda.js           # Construcción de URLs de búsqueda
 │
-├─ js/                         # Núcleo compartido y vistas imperativas (legacy)
+├─ js/                         # Núcleo compartido y módulos legacy conservados
 │  ├─ config.js                # Rutas, claves de storage y credenciales demo
-│  ├─ main.js                  # Montaje de layout en páginas no migradas
 │  ├─ nucleo/                  # Almacén global, sesión y sessionStorage
 │  ├─ datos/
 │  │  ├─ semilla/              # Datos iniciales de demostración
 │  │  └─ repositorios/         # Acceso a servicios, usuarios, reservas, etc.
 │  ├─ dominio/
 │  │  └─ servicios/            # Reglas puras: filtros, reservas e ingresos
-│  ├─ componentes/             # Layout, UI y secciones imperativas
-│  ├─ paginas/                 # Controladores de las vistas no migradas
+│  ├─ componentes/             # Componentes imperativos usados por las pruebas unitarias
 │  └─ utilidades/              # DOM, fechas, formato y validaciones
 │
 ├─ css/
@@ -121,8 +124,8 @@ Petcare es una aplicación frontend multi-página (MPA) sin backend. con Vite se
 | **Núcleo** | `js/nucleo/` | Estado global, sesión, persistencia y notificación de cambios. |
 | **Datos** | `js/datos/` | Datos  y repositorios de acceso al estado. |
 | **Dominio** | `js/dominio/` | Reglas de negocio puras: filtros, reservas e ingresos. |
-| **Componentes** | `js/componentes/` y `src/componentes/` | Layout, UI y secciones reutilizables (imperativas y React). |
-| **Páginas** | `js/paginas/` y `src/paginas/` | Controladores y componentes de cada vista. |
+| **Componentes** | `js/componentes/` y `src/componentes/` | UI compartida y componentes legacy que aún validan las pruebas unitarias. |
+| **Páginas** | `src/paginas/` | Componentes React de cada vista. |
 | **Utilidades** | `js/utilidades/` y `src/utilidades/` | Formato, fechas, validaciones, DOM y búsqueda. |
 
 ### Flujo de datos
@@ -149,7 +152,7 @@ Petcare es una aplicación frontend multi-página (MPA) sin backend. con Vite se
 
 **unitarias**, **integración (React)** y **End-to-End**.
 
-El reporte HTML se genera en `coverage/index.html`.
+El reporte HTML se genera en `coverage/index.html`. La configuración exige un mínimo del 85 % en sentencias, ramas, funciones y líneas; las seis páginas React y sus componentes también forman parte de la medición.
 
 ### Pruebas unitarias
 
@@ -171,7 +174,13 @@ El reporte HTML se genera en `coverage/index.html`.
 |---|---|
 | `hooks.test.jsx` | `useEstado`, `useSesion`, `useBuscador` y `useFavorito`. |
 | `componentes.test.jsx` | `HuellaIcono`, `Valoracion`, `Testimonio`, `TarjetaServicio`, `TarjetaProfesional`, `Navbar` y `Footer`. |
+| `componentes-catalogo.test.jsx` | `PanelFiltros` y `TarjetaReserva` en React: filtros, intención de reserva, roles y horarios. |
 | `pagina-inicio.test.jsx` | `Buscador`, `construirUrlBusqueda` y render completo de `InicioPage`. |
+| `pagina-profesionales.test.jsx` | Catálogo React: categorías, búsqueda, filtros, estado vacío, URL y paginación. |
+| `pagina-servicio.test.jsx` | Detalle React: perfil inexistente, galería, favoritos, intención de reserva y tarjeta de reserva. |
+| `pagina-acceso.test.jsx` | Acceso React: sesión activa, login, registro, validaciones, visibilidad de contraseña, roles y retorno. |
+| `pagina-panel-familia.test.jsx` | Panel de familia React: pestañas, resumen, mensajes, mascotas, favoritos, cuenta y protección por rol. |
+| `pagina-panel-profesional.test.jsx` | Panel profesional React: agenda, solicitudes, servicios, ingresos, perfil, estados vacíos y protección por rol. |
 
 ### Pruebas End-to-End
 
