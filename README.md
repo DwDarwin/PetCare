@@ -4,6 +4,10 @@
 
 Loa datos estan almacenados en **Local storage** 
 
+Despliegue en servidor gratuito cloudflare: (claudfler)
+Url: https://petcare.dwmotog5.workers.dev 
+
+
 ## Desarrollado por:
 
 Adriana Ubaque (id: 100187255 )
