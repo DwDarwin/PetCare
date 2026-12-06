@@ -1,0 +1,393 @@
+/*
+   PETCARE · SERVICIO
+   Detalle del servicio, cuidador y tarjeta de reserva.
+   */
+
+.pagina-servicio .detalle-heroe {
+  padding-block: var(--espacio-xl);
+  background-color: var(--color-secundario);
+  color: var(--color-texto-inverso);
+}
+
+.pagina-servicio .detalle-heroe .migas-pan,
+.pagina-servicio .detalle-heroe .enlace-volver {
+  color: var(--color-texto-inverso-suave);
+}
+
+.pagina-servicio .detalle-heroe__titulo {
+  margin-bottom: var(--espacio-xs);
+  color: var(--color-texto-inverso);
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+}
+
+.pagina-servicio .detalle-heroe__texto {
+  margin-bottom: 0;
+  color: var(--color-texto-inverso-suave);
+  font-size: var(--tamano-lg);
+}
+
+.pagina-servicio .detalle-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(20rem, 1fr);
+  gap: var(--espacio-lg);
+  align-items: start;
+  padding-block: var(--espacio-xl) var(--espacio-2xl);
+}
+
+.pagina-servicio .detalle-columna {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-lg);
+  min-width: 0;
+}
+
+.pagina-servicio .galeria-servicio {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radio-xl);
+  background-color: var(--color-azul-claro);
+  overflow: hidden;
+}
+
+.pagina-servicio .galeria-servicio img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pagina-servicio .galeria-servicio__insignias {
+  position: absolute;
+  top: var(--espacio-md);
+  left: var(--espacio-md);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espacio-xs);
+}
+
+.pagina-servicio .galeria-servicio__favorito {
+  position: absolute;
+  top: var(--espacio-md);
+  right: var(--espacio-md);
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  border: 1px solid var(--color-borde);
+  border-radius: 50%;
+  background-color: var(--color-superficie);
+  color: var(--color-primario);
+  font-size: 1.1rem;
+}
+
+.pagina-servicio .galeria-servicio__favorito.activo {
+  border-color: var(--color-acento);
+  background-color: var(--color-naranja-suave);
+  color: var(--color-acento);
+}
+
+.pagina-servicio .detalle-seccion__titulo {
+  margin-bottom: var(--espacio-sm);
+  font-size: var(--tamano-2xl);
+}
+
+.pagina-servicio .detalle-seccion__texto {
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-sm);
+}
+
+.pagina-servicio .lista-incluye {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--espacio-md);
+  margin: var(--espacio-md) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pagina-servicio .incluye-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.pagina-servicio .incluye-item i {
+  margin-bottom: var(--espacio-2xs);
+  color: var(--color-acento);
+  font-size: 1.15rem;
+}
+
+.pagina-servicio .incluye-item strong {
+  color: var(--color-texto);
+  font-size: var(--tamano-sm);
+}
+
+.pagina-servicio .incluye-item span {
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-xs);
+}
+
+.pagina-servicio .nota-servicio {
+  margin-top: var(--espacio-md);
+  padding: var(--espacio-md);
+  border-radius: var(--radio-md);
+  background-color: var(--color-azul-claro);
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-xs);
+}
+
+.pagina-servicio .nota-servicio strong {
+  color: var(--color-texto);
+}
+
+.pagina-servicio .perfil-cuidador {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--espacio-md);
+}
+
+.pagina-servicio .perfil-cuidador__avatar {
+  width: 4.5rem;
+  height: 4.5rem;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: var(--color-naranja-suave);
+  color: var(--color-acento);
+  display: grid;
+  place-items: center;
+  font-family: var(--fuente-titulos);
+  font-size: var(--tamano-xl);
+  font-weight: var(--peso-bold);
+  overflow: hidden;
+}
+
+.pagina-servicio .perfil-cuidador__avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pagina-servicio .perfil-cuidador__nombre {
+  margin-bottom: 0.15rem;
+  font-size: var(--tamano-xl);
+}
+
+.pagina-servicio .perfil-cuidador__texto {
+  margin: var(--espacio-xs) 0;
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-sm);
+}
+
+.pagina-servicio .perfil-cuidador__verificado {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--color-exito);
+  font-size: var(--tamano-xs);
+  font-weight: var(--peso-semibold);
+}
+
+.pagina-servicio .tarjeta-reserva {
+  position: sticky;
+  top: calc(var(--altura-navbar) + var(--espacio-md));
+  padding: var(--espacio-lg);
+}
+
+.pagina-servicio .tarjeta-reserva__titulo {
+  margin-bottom: var(--espacio-xs);
+  font-size: var(--tamano-xl);
+}
+
+.pagina-servicio .tarjeta-reserva__precio {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  margin-bottom: var(--espacio-2xs);
+}
+
+.pagina-servicio .tarjeta-reserva__precio .precio {
+  font-size: var(--tamano-4xl);
+}
+
+.pagina-servicio .tarjeta-reserva__unidad {
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-sm);
+}
+
+.pagina-servicio .tarjeta-reserva__duracion {
+  margin-bottom: var(--espacio-md);
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-xs);
+}
+
+.pagina-servicio .tarjeta-reserva__seccion {
+  padding-block: var(--espacio-md);
+  border-top: 1px solid var(--color-borde);
+}
+
+.pagina-servicio .tarjeta-reserva__subtitulo {
+  margin-bottom: var(--espacio-xs);
+  font-size: var(--tamano-sm);
+  font-weight: var(--peso-semibold);
+}
+
+.pagina-servicio .calendario-cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-sm);
+  margin-bottom: var(--espacio-xs);
+}
+
+.pagina-servicio .calendario-cabecera__mes {
+  margin: 0;
+  color: var(--color-texto);
+  font-size: var(--tamano-sm);
+  font-weight: var(--peso-semibold);
+}
+
+.pagina-servicio .calendario-cabecera__flecha {
+  display: grid;
+  width: 1.9rem;
+  height: 1.9rem;
+  place-items: center;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-sm);
+  background-color: var(--color-superficie);
+  color: var(--color-texto);
+}
+
+.pagina-servicio .calendario-semana {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.pagina-servicio .dia-calendario {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1rem;
+  padding: 0.55rem 0.25rem;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-md);
+  background-color: var(--color-superficie);
+  color: var(--color-texto);
+  font-size: var(--tamano-xs);
+}
+
+.pagina-servicio .dia-calendario span {
+  color: var(--color-texto-suave);
+  font-size: 0.65rem;
+  text-transform: uppercase;
+}
+
+.pagina-servicio .dia-calendario strong {
+  font-size: var(--tamano-lg);
+  line-height: 1.1;
+}
+
+.pagina-servicio .dia-calendario.activo {
+  border-color: var(--color-primario);
+  background-color: var(--color-primario);
+  color: var(--color-texto-inverso);
+}
+
+.pagina-servicio .dia-calendario.activo span {
+  color: var(--color-texto-inverso-suave);
+}
+
+.pagina-servicio .franjas-horarias {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.pagina-servicio .franja {
+  padding: 0.55rem 0.35rem;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-md);
+  background-color: var(--color-superficie);
+  color: var(--color-texto);
+  font-size: var(--tamano-xs);
+  font-weight: var(--peso-medio);
+}
+
+.pagina-servicio .franja:hover:not(:disabled) {
+  border-color: var(--color-secundario);
+  color: var(--color-secundario);
+}
+
+.pagina-servicio .franja.activa {
+  border-color: var(--color-acento);
+  background-color: var(--color-naranja-suave);
+  color: var(--color-acento);
+}
+
+.pagina-servicio .franja:disabled {
+  background-color: var(--color-azul-claro);
+  color: var(--color-texto-suave);
+  text-decoration: line-through;
+  opacity: 0.65;
+}
+
+.pagina-servicio .resumen-reserva {
+  padding: var(--espacio-sm);
+  border-radius: var(--radio-md);
+  background-color: var(--color-azul-claro);
+  font-size: var(--tamano-xs);
+}
+
+.pagina-servicio .resumen-reserva__fila {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--espacio-sm);
+  padding-block: 0.2rem;
+}
+
+.pagina-servicio .resumen-reserva__fila--total {
+  margin-top: 0.35rem;
+  padding-top: 0.45rem;
+  border-top: 1px solid var(--color-borde);
+  color: var(--color-primario);
+  font-size: var(--tamano-sm);
+  font-weight: var(--peso-bold);
+}
+
+.pagina-servicio .tarjeta-reserva__nota {
+  margin-top: var(--espacio-xs);
+  color: var(--color-texto-suave);
+  font-size: 0.7rem;
+  text-align: center;
+}
+
+.pagina-servicio .tarjeta-reserva__ayuda {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--espacio-sm);
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-xs);
+}
+
+@media (width <= 991.98px) {
+  .pagina-servicio .detalle-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .pagina-servicio .tarjeta-reserva {
+    position: static;
+  }
+
+  .pagina-servicio .lista-incluye {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (width <= 575.98px) {
+  .pagina-servicio .franjas-horarias {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pagina-servicio .perfil-cuidador {
+    flex-direction: column;
+  }
+}

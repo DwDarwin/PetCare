@@ -1,0 +1,165 @@
+/* 
+   PETCARE · PANEL PROFESIONAL
+   Estilos exclusivos del panel del profesional.
+   */
+
+.pagina-panel-profesional .panel-contenido {
+  padding-block: var(--espacio-lg) var(--espacio-2xl);
+}
+
+.pagina-panel-profesional .rejilla-resumen {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(18rem, 1fr);
+  gap: var(--espacio-lg);
+  align-items: start;
+}
+
+.pagina-panel-profesional .columna-resumen {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-lg);
+  min-width: 0;
+}
+
+.pagina-panel-profesional .agenda-dia {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-sm);
+}
+
+.pagina-panel-profesional .solicitud-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-md);
+  padding-block: var(--espacio-md);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.pagina-panel-profesional .solicitud-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.pagina-panel-profesional .solicitud-item__info {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--espacio-sm);
+  min-width: 0;
+}
+
+.pagina-panel-profesional .solicitud-item__icono {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: var(--radio-md);
+  background-color: var(--color-azul-claro);
+  color: var(--color-secundario);
+  font-size: 1.1rem;
+}
+
+.pagina-panel-profesional .solicitud-item__titulo {
+  margin: 0;
+  color: var(--color-texto);
+  font-size: var(--tamano-sm);
+  font-weight: var(--peso-semibold);
+}
+
+.pagina-panel-profesional .solicitud-item__detalle {
+  margin: 0.15rem 0 0;
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-xs);
+}
+
+.pagina-panel-profesional .solicitud-item__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espacio-xs);
+}
+
+.pagina-panel-profesional .lista-servicios {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-md);
+}
+
+.pagina-panel-profesional .servicio-item {
+  padding-bottom: var(--espacio-md);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.pagina-panel-profesional .servicio-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.pagina-panel-profesional .servicio-item__nombre {
+  margin-bottom: 0.15rem;
+  color: var(--color-texto);
+  font-size: var(--tamano-sm);
+  font-weight: var(--peso-semibold);
+}
+
+.pagina-panel-profesional .servicio-item__detalle {
+  margin: 0 0 var(--espacio-xs);
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-xs);
+}
+
+.pagina-panel-profesional .disponibilidad {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-xs);
+  font-size: var(--tamano-sm);
+}
+
+.pagina-panel-profesional .disponibilidad__fila {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-sm);
+  padding-block: 0.35rem;
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.pagina-panel-profesional .disponibilidad__fila:last-child {
+  border-bottom: 0;
+}
+
+.pagina-panel-profesional .resumen-ingresos {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-xs);
+  font-size: var(--tamano-sm);
+}
+
+.pagina-panel-profesional .resumen-ingresos__fila {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--espacio-sm);
+}
+
+.pagina-panel-profesional .resumen-ingresos__fila--total {
+  margin-top: var(--espacio-xs);
+  padding-top: var(--espacio-xs);
+  border-top: 1px solid var(--color-borde);
+  color: var(--color-primario);
+  font-size: var(--tamano-lg);
+  font-weight: var(--peso-bold);
+}
+
+.pagina-panel-profesional .formulario-perfil {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-md);
+  max-width: 46rem;
+}
+
+@media (width <= 991.98px) {
+  .pagina-panel-profesional .rejilla-resumen {
+    grid-template-columns: 1fr;
+  }
+}

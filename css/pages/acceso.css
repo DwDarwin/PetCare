@@ -1,0 +1,181 @@
+
+
+.pagina-acceso .acceso-heroe {
+  padding-block: var(--espacio-2xl);
+  background-color: var(--color-fondo);
+}
+
+.pagina-acceso .acceso-heroe__rejilla {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  gap: var(--espacio-xl);
+  align-items: center;
+}
+
+.pagina-acceso .acceso-heroe__titulo {
+  margin-bottom: var(--espacio-sm);
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+}
+
+.pagina-acceso .acceso-heroe__texto {
+  max-width: 40rem;
+  margin-bottom: var(--espacio-md);
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-lg);
+}
+
+.pagina-acceso .acceso-heroe__sellos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espacio-xs);
+}
+
+.pagina-acceso .acceso-heroe__media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radio-xl);
+  object-fit: cover;
+}
+
+.pagina-acceso .rejilla-acceso {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--espacio-lg);
+  align-items: start;
+  padding-bottom: var(--espacio-2xl);
+}
+
+.pagina-acceso .tarjeta-acceso {
+  padding: var(--espacio-xl);
+}
+
+.pagina-acceso .tarjeta-acceso__etiqueta {
+  display: inline-block;
+  margin-bottom: var(--espacio-sm);
+  padding: 0.3rem 0.65rem;
+  border-radius: var(--radio-pildora);
+  background-color: var(--color-azul-claro);
+  color: var(--color-secundario);
+  font-size: var(--tamano-xs);
+  font-weight: var(--peso-bold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pagina-acceso .tarjeta-acceso__etiqueta--naranja {
+  background-color: var(--color-naranja-suave);
+  color: var(--color-acento);
+}
+
+.pagina-acceso .tarjeta-acceso__titulo {
+  margin-bottom: var(--espacio-xs);
+  font-size: var(--tamano-3xl);
+}
+
+.pagina-acceso .tarjeta-acceso__texto {
+  margin-bottom: var(--espacio-lg);
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-sm);
+}
+
+.pagina-acceso .formulario-acceso {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-md);
+}
+
+.pagina-acceso .fila-entre {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-sm);
+}
+
+.pagina-acceso .separador-texto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-sm);
+  text-align: center;
+}
+
+.pagina-acceso .boton--google {
+  border-color: var(--color-borde-fuerte);
+  background-color: var(--color-superficie);
+  color: var(--color-primario);
+}
+
+.pagina-acceso .boton--google:hover {
+  border-color: var(--color-secundario);
+  background-color: var(--color-superficie-alt);
+  color: var(--color-primario);
+}
+
+.pagina-acceso .alerta--info {
+  background-color: var(--color-secundario);
+  color: var(--color-texto-inverso);
+}
+
+.pagina-acceso .alerta--info a {
+  color: var(--color-texto-inverso);
+  text-decoration: underline;
+}
+
+.pagina-acceso .selector-rol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--espacio-xs);
+}
+
+.pagina-acceso .selector-rol__opcion {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.65rem 0.5rem;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-md);
+  background-color: var(--color-superficie);
+  color: var(--color-texto);
+  font-size: var(--tamano-sm);
+  font-weight: var(--peso-medio);
+  cursor: pointer;
+}
+
+.pagina-acceso .selector-rol__opcion input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.pagina-acceso .selector-rol__opcion:has(input:checked) {
+  border-color: var(--color-primario);
+  background-color: var(--color-primario);
+  color: var(--color-texto-inverso);
+}
+
+.pagina-acceso .banner-ayuda {
+  margin-bottom: var(--espacio-2xl);
+}
+
+.pagina-acceso .alerta-sesion {
+  margin-bottom: var(--espacio-lg);
+}
+
+@media (width <= 991.98px) {
+  .pagina-acceso .acceso-heroe__rejilla,
+  .pagina-acceso .rejilla-acceso {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (width <= 575.98px) {
+  .pagina-acceso .tarjeta-acceso {
+    padding: var(--espacio-lg);
+  }
+
+  .pagina-acceso .selector-rol {
+    grid-template-columns: 1fr;
+  }
+}

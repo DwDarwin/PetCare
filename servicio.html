@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Detalle del servicio · Petcare</title>
+    <meta name="description" content="Conoce el perfil del profesional, revisa su disponibilidad y solicita el cuidado que tu mascota necesita.">
+    <link rel="icon" href="/assets/img/marca/isotipo-petcare.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/pages/servicio.css">
+  </head>
+  <body class="pagina-servicio" data-pagina="servicio">
+    <a class="salto-contenido" href="#contenido">Saltar al contenido</a>
+    <header id="barra-navegacion"></header>
+
+    <main id="contenido">
+      <section class="detalle-heroe">
+        <div class="contenedor">
+          <a class="enlace-volver texto-pequeno" id="enlace-volver" href="/profesionales.html">
+            <i class="bi bi-arrow-left me-1" aria-hidden="true"></i> Volver a servicios
+          </a>
+          <ul class="migas-pan mt-2" id="migas-servicio"></ul>
+          <p class="heroe__etiqueta" id="etiqueta-servicio"></p>
+          <h1 class="detalle-heroe__titulo" id="titulo-servicio"></h1>
+          <p class="detalle-heroe__texto" id="texto-servicio"></p>
+        </div>
+      </section>
+
+      <section class="contenedor detalle-layout">
+        <div class="detalle-columna">
+          <div class="galeria-servicio" id="galeria-servicio"></div>
+
+          <article class="tarjeta">
+            <div class="tarjeta__cuerpo" id="sobre-servicio"></div>
+          </article>
+
+          <article class="tarjeta">
+            <div class="tarjeta__cuerpo" id="perfil-cuidador"></div>
+          </article>
+        </div>
+
+        <div id="tarjeta-reserva"></div>
+      </section>
+    </main>
+
+    <footer id="pie-pagina"></footer>
+    <div id="contenedor-notificaciones" aria-live="polite"></div>
+
+    <script type="module" src="/js/main.js"></script>
+    <script type="module" src="/js/paginas/servicio.js"></script>
+  </body>
+</html>

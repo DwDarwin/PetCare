@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Panel profesional · Petcare</title>
+    <meta name="description" content="Gestiona tu agenda, solicitudes, servicios, ingresos y perfil profesional en Petcare.">
+    <link rel="icon" href="/assets/img/marca/isotipo-petcare.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/pages/panel-profesional.css">
+  </head>
+  <body class="pagina-panel-profesional" data-pagina="panel-profesional">
+    <a class="salto-contenido" href="#contenido">Saltar al contenido</a>
+    <header id="barra-navegacion"></header>
+
+    <main id="contenido">
+      <section class="seccion seccion--clara">
+        <div class="contenedor">
+          <div class="panel-heroe">
+            <span class="panel-heroe__chip" id="chip-panel">Profesional Petcare</span>
+            <p class="panel-heroe__etiqueta">Espacio profesional</p>
+            <h1 class="panel-heroe__titulo" id="nombre-panel">Hola de nuevo.</h1>
+            <p class="panel-heroe__texto" id="especialidad-panel">Gestiona tu actividad profesional.</p>
+            <div class="panel-heroe__acciones">
+              <a class="boton boton--claro" id="enlace-perfil-publico" href="/profesionales.html">Ver mi perfil público <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contenedor panel-contenido">
+        <div class="pestanas pestanas-panel" id="pestanas-panel" role="tablist" aria-label="Secciones del panel"></div>
+        <div id="contenido-panel"></div>
+      </section>
+    </main>
+
+    <footer id="pie-pagina"></footer>
+    <div id="contenedor-notificaciones" aria-live="polite"></div>
+
+    <script type="module" src="/js/main.js"></script>
+    <script type="module" src="/js/paginas/panel-profesional.js"></script>
+  </body>
+</html>

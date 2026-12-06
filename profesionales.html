@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profesionales · Petcare</title>
+    <meta name="description" content="Encuentra profesionales verificados para el cuidado de tu mascota en Bogotá: paseos, veterinaria, alojamiento, peluquería y más.">
+    <link rel="icon" href="/assets/img/marca/isotipo-petcare.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/pages/profesionales.css">
+  </head>
+  <body class="pagina-profesionales" data-pagina="profesionales">
+    <a class="salto-contenido" href="#contenido">Saltar al contenido</a>
+    <header id="barra-navegacion"></header>
+
+    <main id="contenido">
+      <section class="listado-heroe">
+        <div class="contenedor">
+          <ul class="migas-pan">
+            <li><a href="/inicio.html">Inicio</a></li>
+            <li>Servicios en Bogotá</li>
+          </ul>
+          <p class="heroe__etiqueta">Cerca de ti, cerca de ellos</p>
+          <h1 class="listado-heroe__titulo">El cuidado ideal está más cerca.</h1>
+          <p class="listado-heroe__texto">Personas de confianza para cada etapa de su vida.</p>
+          <div id="buscador-listado"></div>
+        </div>
+      </section>
+
+      <section class="listado-contenido">
+        <div class="contenedor">
+          <div class="categorias" id="categorias-listado" aria-label="Filtrar por tipo de servicio"></div>
+
+          <div class="listado-layout">
+            <aside class="tarjeta panel-filtros" id="panel-filtros" aria-label="Filtros de búsqueda"></aside>
+
+            <div>
+              <div class="resumen-resultados" id="resumen-resultados"></div>
+              <div class="rejilla-resultados" id="rejilla-resultados"></div>
+              <div class="paginacion" id="paginacion-resultados" aria-label="Paginación de resultados"></div>
+            </div>
+          </div>
+
+          <div class="banner-ayuda">
+            <div>
+              <h2 class="banner-ayuda__titulo">¿No sabes por dónde empezar?</h2>
+              <p class="banner-ayuda__texto">Cuéntanos cómo es tu mascota. Nuestro equipo te ayudará a encontrar a su persona ideal.</p>
+            </div>
+            <a class="boton boton--claro" href="mailto:hola@petcare.com">Hablar con Petcare <i class="bi bi-chat-dots" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="pie-pagina"></footer>
+    <div id="contenedor-notificaciones" aria-live="polite"></div>
+
+    <script type="module" src="/js/main.js"></script>
+    <script type="module" src="/js/paginas/profesionales.js"></script>
+  </body>
+</html>

@@ -1,0 +1,212 @@
+/*
+   PETCARE · PANEL FAMILIA
+   Estilos exclusivos del panel de familias.
+  */
+
+.pagina-panel-familia .panel-contenido {
+  padding-block: var(--espacio-lg) var(--espacio-2xl);
+}
+
+.pagina-panel-familia .rejilla-resumen {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(18rem, 1fr);
+  gap: var(--espacio-lg);
+  align-items: start;
+}
+
+.pagina-panel-familia .columna-resumen {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-lg);
+  min-width: 0;
+}
+
+.pagina-panel-familia .lista-mascotas {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-sm);
+}
+
+.pagina-panel-familia .mascota-item {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-sm);
+  padding: var(--espacio-sm);
+  border-radius: var(--radio-md);
+  background-color: var(--color-azul-claro);
+  color: var(--color-texto);
+  text-decoration: none;
+}
+
+.pagina-panel-familia .mascota-item:hover {
+  background-color: var(--color-azul-suave);
+  color: var(--color-texto);
+}
+
+.pagina-panel-familia .mascota-item__imagen {
+  width: 3.5rem;
+  height: 3.5rem;
+  flex-shrink: 0;
+  border-radius: var(--radio-sm);
+  background-color: var(--color-superficie);
+  object-fit: cover;
+}
+
+.pagina-panel-familia .mascota-item__nombre {
+  display: block;
+  color: var(--color-texto);
+  font-size: var(--tamano-sm);
+  font-weight: var(--peso-semibold);
+}
+
+.pagina-panel-familia .mascota-item__detalle {
+  display: block;
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-xs);
+}
+
+.pagina-panel-familia .mascota-item__flecha {
+  margin-left: auto;
+  color: var(--color-texto-suave);
+}
+
+.pagina-panel-familia .mensaje-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--espacio-sm);
+  padding-block: var(--espacio-sm);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.pagina-panel-familia .mensaje-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.pagina-panel-familia .mensaje-item__contenido {
+  flex: 1;
+  min-width: 0;
+}
+
+.pagina-panel-familia .mensaje-item__cabecera {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--espacio-sm);
+}
+
+.pagina-panel-familia .mensaje-item__nombre {
+  margin: 0;
+  color: var(--color-texto);
+  font-size: var(--tamano-sm);
+  font-weight: var(--peso-semibold);
+}
+
+.pagina-panel-familia .mensaje-item__hora {
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-xs);
+  white-space: nowrap;
+}
+
+.pagina-panel-familia .mensaje-item__texto {
+  margin: 0.15rem 0 0;
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-sm);
+}
+
+.pagina-panel-familia .mensaje-item--nuevo .mensaje-item__texto {
+  color: var(--color-texto);
+  font-weight: var(--peso-medio);
+}
+
+.pagina-panel-familia .mensaje-item__punto {
+  width: 0.45rem;
+  height: 0.45rem;
+  flex-shrink: 0;
+  margin-top: 0.45rem;
+  border-radius: 50%;
+  background-color: var(--color-acento);
+}
+
+.pagina-panel-familia .lista-favoritos {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-xs);
+}
+
+.pagina-panel-familia .favorito-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-sm);
+  padding-block: var(--espacio-xs);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.pagina-panel-familia .favorito-item:last-child {
+  border-bottom: 0;
+}
+
+.pagina-panel-familia .favorito-item__nombre {
+  display: block;
+  color: var(--color-texto);
+  font-size: var(--tamano-sm);
+  font-weight: var(--peso-semibold);
+  text-decoration: none;
+}
+
+.pagina-panel-familia .favorito-item__detalle {
+  display: block;
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-xs);
+}
+
+.pagina-panel-familia .rejilla-mascotas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--espacio-md);
+}
+
+.pagina-panel-familia .tarjeta-mascota {
+  display: flex;
+  gap: var(--espacio-md);
+  padding: var(--espacio-md);
+}
+
+.pagina-panel-familia .tarjeta-mascota__imagen {
+  width: 6rem;
+  height: 6rem;
+  flex-shrink: 0;
+  border-radius: var(--radio-md);
+  object-fit: cover;
+}
+
+.pagina-panel-familia .tarjeta-mascota__nombre {
+  margin-bottom: 0.15rem;
+  font-size: var(--tamano-lg);
+}
+
+.pagina-panel-familia .tarjeta-mascota__detalle {
+  margin: 0;
+  color: var(--color-texto-suave);
+  font-size: var(--tamano-xs);
+}
+
+.pagina-panel-familia .formulario-cuenta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-md);
+  max-width: 40rem;
+}
+
+@media (width <= 991.98px) {
+  .pagina-panel-familia .rejilla-resumen {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (width <= 767.98px) {
+  .pagina-panel-familia .rejilla-mascotas {
+    grid-template-columns: 1fr;
+  }
+}
